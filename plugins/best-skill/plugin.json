@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "best-skill",
+  "version": "0.4.0",
+  "description": "한국 서비스를 만들 때 AI가 빠뜨리는 기능, 국내 규정, 화면 상태, 한글 처리를 채워 줘요.",
+  "author": { "name": "dohyeon-kr" },
+  "repository": "https://github.com/dohyeon-kr/korean-web-service-skill",
+  "keywords": ["korean", "web", "ux", "compliance", "typography"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "best-skill",
+        "shortDescription": "한국 서비스에서 빠지기 쉬운 것 채우기",
+        "developerName": "dohyeon-kr",
+        "category": "Productivity",
+        "defaultPrompt": ["미용실 예약 사이트를 만들어 줘", "이 결제 화면에 빠진 것이 있는지 봐 줘"]
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "best-skill",
+  "description": "한국 서비스를 만들 때 쓰는 스킬",
+  "owner": { "name": "dohyeon-kr" },
+  "plugins": [
+    {
+      "name": "best-skill",
+      "source": "./plugins/best-skill",
+      "description": "한국 서비스를 만들 때 AI가 빠뜨리는 기능, 국내 규정, 화면 상태, 한글 처리를 채워 줘요."
+    }
+  ]
+}

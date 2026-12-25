@@ -1,0 +1,12 @@
+{
+  "name": "best-skill",
+  "interface": { "displayName": "best-skill" },
+  "plugins": [
+    {
+      "name": "best-skill",
+      "source": { "source": "local", "path": "./plugins/best-skill" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}
