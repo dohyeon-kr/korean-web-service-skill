@@ -45,6 +45,37 @@ Claude Code는 스킬에 딸린 파일을 읽을 때 허락을 물을 수 있어
 network_access = true
 ```
 
+## 설치 없이 연결하기 (MCP)
+
+Best.(https://best.dohyeon.kr)의 자료를 AI가 필요할 때 바로 찾아 써요. 로그인 없이 무료예요. 자료가 바뀌어도 다시 연결할 필요가 없어요.
+
+**Claude Code**
+
+```sh
+claude mcp add --scope user --transport http best https://best.dohyeon.kr/mcp
+```
+
+**Codex**
+
+```sh
+codex mcp add best --url https://best.dohyeon.kr/mcp
+```
+
+**claude.ai**: 설정의 커넥터에서 맞춤 커넥터를 추가하고 `https://best.dohyeon.kr/mcp`를 넣어요. 회사 계정이라면 관리자가 먼저 추가해야 해요.
+
+| 도구 | 하는 일 |
+| --- | --- |
+| `find_feature_rule` | 기능 규칙과 국내 규정 찾기 |
+| `get_feature_guide` | 기능 하나의 추천 방법, 규정, 확인 목록 |
+| `find_design_example` | 느낌이나 바라는 것에 맞는 화면 예시 |
+| `find_korean_font` | 무료 한글 글꼴과 웹폰트 코드 |
+
+MCP는 자료만 찾아 줘요. 서비스를 만드는 순서와 글자 배치 검사까지 쓰려면 스킬을 설치하세요.
+
+연결한 횟수, 부른 도구와 답을 찾았는지, AI 이름, 하루에 쓴 사람의 대략적인 수를 세요. 질문과 입력한 글, IP 주소는 저장하지 않아요. 스킬에는 사용 기록을 보내는 코드가 없어요.
+
+국내 규정은 확인한 날의 원문을 정리한 것이고 법률 자문이 아니에요.
+
 ## 쓰는 예
 
 평소처럼 부탁하면 돼요.
