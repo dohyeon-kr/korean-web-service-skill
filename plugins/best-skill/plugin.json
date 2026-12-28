@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "best-skill",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "한국 서비스를 만들 때 AI가 빠뜨리는 기능, 국내 규정, 화면 상태, 한글 처리를 채워 줘요.",
   "author": { "name": "dohyeon-kr" },
   "repository": "https://github.com/dohyeon-kr/korean-web-service-skill",
